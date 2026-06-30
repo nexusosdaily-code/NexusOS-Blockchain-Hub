@@ -51,7 +51,7 @@ scipy
 werkzeug
 psycopg2-binary
 flask-socketio
-python-socketio==5.14.3
+python-socketio==5.16.2
 socketio
 python-docx
 python-docx
