@@ -37,7 +37,6 @@ plotly>=5.18.0
 networkx>=3.2.1
 
 # PDF Processing
-pypdf2>=3.0.1
 
 # Utilities
 python-dotenv>=1.0.0
@@ -52,7 +51,6 @@ werkzeug
 psycopg2-binary
 flask-socketio
 python-socketio==5.16.2
-socketio
 python-docx
 python-docx
 twilio
